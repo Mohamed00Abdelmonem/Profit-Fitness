@@ -1,0 +1,382 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Machines — Profit Fitnees</title>
+  <script>tailwind.config={theme:{extend:{colors:{gold:{DEFAULT:'#f5b041'}},fontFamily:{display:['Poppins','Inter','system-ui','sans-serif']}}}}</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="antialiased">
+  <div id="shell-root" class="app-shell min-h-screen flex">
+    <div class="shell-overlay"></div>
+    <aside class="app-sidebar hidden md:flex flex-col w-72 p-5 gap-6 glass rounded-2xl sticky top-6 m-6 h-[calc(100vh-48px)] overflow-hidden">
+      <a href="landing.html" class="flex items-center gap-3 sidebar-brand">
+        <div class="sidebar-brand-icon rounded-xl p-2 bg-gradient-to-br from-[#1b1b1d] to-[#111112]"><img src="assets/golds-logo.png" alt="Golds logo" class="w-9 h-9 object-contain"/></div>
+        <div class="sidebar-brand-text"><div class="text-white font-semibold text-lg">Profit Fitnees</div><div class="sidebar-meta text-stone-400 text-xs uppercase tracking-widest">Smart Fitness OS</div></div>
+      </a>
+      <nav aria-label="Primary" class="flex-1 overflow-y-auto pr-1">
+        <ul class="space-y-1 text-sm">
+              <li><a href="landing.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">Home</span></a></li>
+              <li><a href="dashboard.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">Dashboard</span></a></li>
+              <li><a href="programs.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">Programs</span></a></li>
+              <li><a href="workout.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">Workouts</span></a></li>
+              <li><a href="classes.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">Classes</span></a></li>
+              <li><a href="coaches.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">Coaches</span></a></li>
+              <li><a href="community.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">Community</span></a></li>
+              <li><a href="blogs.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">Blogs</span></a></li>
+              <li><a href="crowd.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">Crowd</span></a></li>
+              <li><a href="inbody.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">InBody</span></a></li>
+              <li><a href="machines.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">Machines</span></a></li>
+              <li><a href="nutrition.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">Nutrition</span></a></li>
+              <li><a href="smart-test.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">Smart Test</span></a></li>
+              <li><a href="achievements.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">Achievements</span></a></li>
+              <li><a href="store.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">Store</span></a></li>
+              <li><a href="membership.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">Membership</span></a></li>
+              <li><a href="notifications.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">Notifications</span></a></li>
+              <li><a href="settings.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">Settings</span></a></li>
+              <li><a href="support.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">Support</span></a></li>
+              <li><a href="profile.html" data-nav-link class="sidebar-link group flex items-center gap-3 p-3 rounded-xl fast-trans border border-transparent hover:bg-white/3 focus-visible-ring"><span class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-gold to-amber-200 shadow-[0_0_18px_rgba(245,176,65,0.35)]"></span><span class="sidebar-label">Profile</span></a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer pt-3 border-t border-white/6 text-sm"><div class="text-stone-400">Active Membership</div><div class="mt-2 flex items-center justify-between"><div><div class="text-white font-semibold">Gold Elite</div><div class="text-stone-400 text-xs">Valid until May 2027</div></div><div class="bg-gradient-to-br from-[#2a2a2a]/80 to-[#161616]/60 p-2 rounded-lg text-gold">&#9679;</div></div></div>
+    </aside>
+    <main class="flex-1 p-5 md:p-8 overflow-y-auto safe-bottom">
+      <header class="sticky top-6 z-30 glass rounded-2xl p-3 md:p-4 mb-6 flex items-center justify-between fast-trans backdrop-blur-xl">
+        <div class="flex items-center gap-3 md:gap-4"><button id="mobileMenuBtn" class="md:hidden p-2 rounded-lg bg-white/3 focus-visible-ring" aria-label="Open menu"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 7h16M4 12h16M4 17h16" stroke-width="1.6" stroke-linecap="round"/></svg></button><button id="sidebarToggle" class="hidden md:inline-flex sidebar-toggle p-2 rounded-lg bg-white/3 focus-visible-ring" aria-label="Toggle sidebar" aria-pressed="false"><svg class="w-5 h-5 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 6l6 6-6 6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="hidden md:flex items-center gap-4"><h1 class="text-white font-extrabold text-lg">Smart Machines</h1><div class="text-stone-400 text-sm">Premium smart gym platform</div></div></div>
+        <div class="flex items-center gap-3"><button id="themeToggle" class="hidden sm:inline-flex p-2 rounded-lg bg-white/3 focus-visible-ring" aria-label="Toggle theme" aria-pressed="false"><span data-theme-icon="dark" aria-hidden="true"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.5"/><path d="M12 2v2.2M12 19.8V22M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2 12h2.2M19.8 12H22M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span><span data-theme-icon="light" class="hidden" aria-hidden="true"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 1 0 9.8 9.8Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button><div class="relative hidden sm:flex items-center"><label for="search" class="sr-only">Search</label><input id="search" class="glass rounded-xl px-3 py-2 pl-10 pr-3 w-64 bg-transparent text-white placeholder:opacity-60 fast-trans focus-visible-ring" placeholder="Search"/><svg class="absolute left-3 w-4 h-4 text-stone-400" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="11" cy="11" r="6" stroke="currentColor" stroke-width="1.2"/></svg></div><a href="profile.html" class="flex items-center gap-3 rounded-2xl bg-white/3 px-3 py-2 hover:bg-white/6 fast-trans"><div class="text-right hidden sm:block"><div class="text-white font-semibold">Mohamed</div><div class="text-stone-400 text-xs">Gold Elite</div></div><img src="assets/img/user.png" alt="avatar" class="w-10 h-10 rounded-full object-cover border border-white/6"/></a></div>
+      </header>
+      <div id="page-main">
+      <div class="space-y-8">
+        <div class="glass rounded-3xl p-8">
+          <div class="flex items-center justify-between mb-2"><div class="text-gold text-xs font-bold uppercase tracking-wider">Equipment Library</div><div class="text-stone-400 text-sm">21 machines available</div></div>
+          <h1 class="text-3xl font-black mb-1">Smart Machines & Equipment</h1>
+          <p class="text-stone-300">Scan QR codes for instant tutorials, form cues, and safety reminders</p>
+          <div class="mt-6 flex gap-2 flex-wrap"><button class="glass px-4 py-2 rounded-xl text-sm border border-gold/30 text-gold">All Equipment</button><button class="glass px-4 py-2 rounded-xl text-sm border border-white/10 text-stone-300">Chest</button><button class="glass px-4 py-2 rounded-xl text-sm border border-white/10 text-stone-300">Legs</button><button class="glass px-4 py-2 rounded-xl text-sm border border-white/10 text-stone-300">Back</button></div>
+        </div>
+
+        <!-- Machine Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Chest Press Machine -->
+          <article class="glass rounded-2xl overflow-hidden hover-lift fast-trans cursor-pointer">
+            <img src="assets/img/Machines/chest press.png" class="w-full h-48 object-cover" alt="Chest Press">
+            <div class="p-5">
+              <div class="flex items-start justify-between mb-3"><div><h3 class="font-black text-lg">Chest Press Machine</h3><p class="text-stone-400 text-sm">Model: Cybex X9</p></div><span class="text-emerald-400 text-xs font-bold bg-emerald-400/10 px-2 py-1 rounded">Available</span></div>
+              <p class="text-stone-300 text-sm mb-4">Guided machine for safe chest development. Perfect for isolating chest with controlled range of motion.</p>
+              <div class="flex gap-2 text-xs">
+                <button class="flex-1 bg-gold text-black px-3 py-2 rounded-lg font-semibold hover:scale-105 fast-trans">Scan QR</button>
+                <button class="tutorial-btn flex-1 glass px-3 py-2 rounded-lg hover:bg-white/10 fast-trans" data-video="assets/img/posts/post1video.mp4" data-poster="assets/img/posts/image.png" data-title="Exercise Tutorial" data-subtitle="Chest Press Machine">Tutorial</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Leg Press -->
+          <article class="glass rounded-2xl overflow-hidden hover-lift fast-trans cursor-pointer">
+            <img src="assets/img/Machines/Leg Press Machine.png" class="w-full h-48 object-cover" alt="Leg Press">
+            <div class="p-5">
+              <div class="flex items-start justify-between mb-3"><div><h3 class="font-black text-lg">Leg Press Machine</h3><p class="text-stone-400 text-sm">Model: Power Tech</p></div><span class="text-emerald-400 text-xs font-bold bg-emerald-400/10 px-2 py-1 rounded">Available</span></div>
+              <p class="text-stone-300 text-sm mb-4">Heavy-duty machine for leg strength. Load capacity up to 600kg with adjustable foot placement.</p>
+              <div class="flex gap-2 text-xs">
+                <button class="flex-1 bg-gold text-black px-3 py-2 rounded-lg font-semibold hover:scale-105 fast-trans">Scan QR</button>
+                <button class="tutorial-btn flex-1 glass px-3 py-2 rounded-lg hover:bg-white/10 fast-trans" data-video="assets/img/posts/post2video.mp4" data-poster="assets/img/posts/image.png" data-title="Exercise Tutorial" data-subtitle="Leg Press Machine">Tutorial</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cable Machine -->
+          <article class="glass rounded-2xl overflow-hidden hover-lift fast-trans cursor-pointer">
+            <img src="assets/img/Machines/Functional Trainer.png" class="w-full h-48 object-cover" alt="Cable Machine">
+            <div class="p-5">
+              <div class="flex items-start justify-between mb-3"><div><h3 class="font-black text-lg">Functional Trainer</h3><p class="text-stone-400 text-sm">Model: Precor Dual</p></div><span class="text-emerald-400 text-xs font-bold bg-emerald-400/10 px-2 py-1 rounded">Available</span></div>
+              <p class="text-stone-300 text-sm mb-4">Dual cable machine for complex movements. Perfect for functional training and compound exercises.</p>
+              <div class="flex gap-2 text-xs">
+                <button class="flex-1 bg-gold text-black px-3 py-2 rounded-lg font-semibold hover:scale-105 fast-trans">Scan QR</button>
+                <button class="tutorial-btn flex-1 glass px-3 py-2 rounded-lg hover:bg-white/10 fast-trans" data-video="assets/img/posts/post1video.mp4" data-poster="assets/img/posts/image.png" data-title="Exercise Tutorial" data-subtitle="Functional Trainer">Tutorial</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Lat Pulldown -->
+          <article class="glass rounded-2xl overflow-hidden hover-lift fast-trans cursor-pointer">
+            <img src="assets/img/Machines/Functional Trainer.png" class="w-full h-48 object-cover" alt="Lat Pulldown">
+            <div class="p-5">
+              <div class="flex items-start justify-between mb-3"><div><h3 class="font-black text-lg">Lat Pulldown Machine</h3><p class="text-stone-400 text-sm">Model: Cybex Arc</p></div><span class="text-emerald-400 text-xs font-bold bg-emerald-400/10 px-2 py-1 rounded">Available</span></div>
+              <p class="text-stone-300 text-sm mb-4">Guided back machine for lat development. Load range 20-180kg with smooth, natural arc motion.</p>
+              <div class="flex gap-2 text-xs">
+                <button class="flex-1 bg-gold text-black px-3 py-2 rounded-lg font-semibold hover:scale-105 fast-trans">Scan QR</button>
+                <button class="tutorial-btn flex-1 glass px-3 py-2 rounded-lg hover:bg-white/10 fast-trans" data-video="assets/img/posts/post2video.mp4" data-poster="assets/img/posts/image.png" data-title="Exercise Tutorial" data-subtitle="Lat Pulldown Machine">Tutorial</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Seated Row -->
+          <article class="glass rounded-2xl overflow-hidden hover-lift fast-trans cursor-pointer">
+            <img src="assets/img/Machines/Seated Row Machine.png" class="w-full h-48 object-cover" alt="Seated Row">
+            <div class="p-5">
+              <div class="flex items-start justify-between mb-3"><div><h3 class="font-black text-lg">Seated Row Machine</h3><p class="text-stone-400 text-sm">Model: Hammer Strength</p></div><span class="text-orange-400 text-xs font-bold bg-orange-400/10 px-2 py-1 rounded">In Use</span></div>
+              <p class="text-stone-300 text-sm mb-4">Heavy-duty row machine. Great for back thickness with independent arm control.</p>
+              <div class="flex gap-2 text-xs">
+                <button class="flex-1 bg-stone-600 text-white px-3 py-2 rounded-lg font-semibold cursor-not-allowed" disabled>In Use (3 min)</button>
+                <button class="tutorial-btn flex-1 glass px-3 py-2 rounded-lg hover:bg-white/10 fast-trans" data-video="assets/img/posts/post1video.mp4" data-poster="assets/img/posts/image.png" data-title="Exercise Tutorial" data-subtitle="Seated Row Machine">Tutorial</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Leg Curl -->
+          <article class="glass rounded-2xl overflow-hidden hover-lift fast-trans cursor-pointer">
+            <img src="assets/img/Machines/Leg Curl Machine.png" class="w-full h-48 object-cover" alt="Leg Curl">
+            <div class="p-5">
+              <div class="flex items-start justify-between mb-3"><div><h3 class="font-black text-lg">Leg Curl Machine</h3><p class="text-stone-400 text-sm">Model: Nautilus</p></div><span class="text-emerald-400 text-xs font-bold bg-emerald-400/10 px-2 py-1 rounded">Available</span></div>
+              <p class="text-stone-300 text-sm mb-4">Isolated hamstring machine. Adjustable seat and adjustable range of motion.</p>
+              <div class="flex gap-2 text-xs">
+                <button class="flex-1 bg-gold text-black px-3 py-2 rounded-lg font-semibold hover:scale-105 fast-trans">Scan QR</button>
+                <button class="tutorial-btn flex-1 glass px-3 py-2 rounded-lg hover:bg-white/10 fast-trans" data-video="assets/img/posts/post2video.mp4" data-poster="assets/img/posts/image.png" data-title="Exercise Tutorial" data-subtitle="Leg Curl Machine">Tutorial</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Equipment Status -->
+        <div class="glass rounded-3xl p-8">
+          <h2 class="text-2xl font-black mb-6">Equipment Status</h2>
+          <div class="grid md:grid-cols-3 gap-6">
+            <div class="text-center">
+              <div class="text-4xl font-black text-emerald-400 mb-2">18</div>
+              <p class="text-stone-400">Equipment Available</p>
+              <div class="w-24 h-2 bg-white/10 rounded-full mx-auto mt-3 overflow-hidden"><div class="w-5/6 h-full bg-emerald-400 rounded-full"></div></div>
+            </div>
+            <div class="text-center">
+              <div class="text-4xl font-black text-orange-400 mb-2">3</div>
+              <p class="text-stone-400">Currently In Use</p>
+              <div class="w-24 h-2 bg-white/10 rounded-full mx-auto mt-3 overflow-hidden"><div class="w-1/6 h-full bg-orange-400 rounded-full"></div></div>
+            </div>
+            <div class="text-center">
+              <div class="text-4xl font-black text-rose-400 mb-2">1</div>
+              <p class="text-stone-400">Needs Maintenance</p>
+              <div class="w-24 h-2 bg-white/10 rounded-full mx-auto mt-3 overflow-hidden"><div class="w-1/12 h-full bg-rose-400 rounded-full"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tips Section -->
+        <div class="glass rounded-3xl p-8">
+          <h2 class="text-2xl font-black mb-6">Pro Tips</h2>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="border-l-4 border-gold pl-4">
+              <div class="font-bold text-lg mb-2">Always scan QR codes</div>
+              <p class="text-stone-400">Each machine has a QR code for form tutorials and safety reminders.</p>
+            </div>
+            <div class="border-l-4 border-gold pl-4">
+              <div class="font-bold text-lg mb-2">Check equipment status</div>
+              <p class="text-stone-400">The app shows real-time availability. Peak hours are 6-8 PM.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      </div>
+    </main>
+  </div>
+
+  <!-- ===== Video Tutorial Modal ===== -->
+  <div id="tutorialModal" role="dialog" aria-modal="true" aria-label="Machine Tutorial" style="display:none" class="fixed inset-0 z-50 flex items-center justify-center p-4">
+    <!-- Backdrop -->
+    <div id="modalBackdrop" class="absolute inset-0 bg-black/80 backdrop-blur-sm"></div>
+
+    <!-- Modal Box -->
+    <div class="relative z-10 w-full max-w-4xl rounded-2xl shadow-2xl flex items-center justify-center" style="background:transparent; max-height:calc(90vh - 40px);">
+
+      <div class="mx-2 md:mx-0 rounded-2xl overflow-hidden shadow-2xl" style="background:#0e0e10;border:1px solid rgba(255,255,255,0.04); display:flex; flex-direction:column; width:100%; max-height:calc(90vh - 60px);">
+        <!-- Header -->
+        <div class="px-6 pt-5 pb-3 flex justify-between items-start">
+          <div class="flex items-center gap-4">
+            <div id="modalPoster" class="w-16 h-10 rounded-lg bg-gradient-to-br from-stone-700 to-stone-800 overflow-hidden flex items-center justify-center text-stone-400 text-xs font-semibold">Tutorial</div>
+            <div>
+              <h2 id="modalTitle" class="text-2xl font-black text-white mb-1">Exercise Tutorial</h2>
+              <p id="modalSubtitle" class="text-stone-400 font-medium">Video and pointers</p>
+            </div>
+          </div>
+          <button id="modalClose" aria-label="Close tutorial" class="p-3 rounded-lg text-stone-300 hover:text-white hover:bg-white/6 fast-trans">
+            <svg viewBox="0 0 24 24" fill="none" class="w-6 h-6"><path d="M18 6 6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+
+        <!-- Video Player with decorative frame -->
+        <div class="p-6 pt-2" style="flex:1; display:flex; align-items:center; justify-content:center;">
+          <div class="video-frame mx-auto" style="width:100%;">
+            <div class="relative w-full rounded-xl overflow-hidden bg-black aspect-video flex items-center justify-center">
+              <video id="tutorialVideo" class="w-full h-full object-contain" controls controlsList="nodownload">
+                <source src="" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+              <!-- subtle play pulse for non-playing state -->
+              <div id="videoPlayPulse" class="pointer-events-none absolute inset-0 flex items-center justify-center opacity-0"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <style>
+    /* Modal animations */
+    #tutorialModal { animation: none; }
+    #tutorialModal.modal-open  { animation: modalFadeIn  .25s ease forwards; }
+    #tutorialModal.modal-close { animation: modalFadeOut .2s  ease forwards; }
+    @keyframes modalFadeIn  { from { opacity:0; transform:translateY(6px) scale(.995); } to { opacity:1; transform:translateY(0) scale(1); } }
+    @keyframes modalFadeOut { from { opacity:1; transform:translateY(0) scale(1); } to { opacity:0; transform:translateY(6px) scale(.995); } }
+
+    /* Decorative responsive video frame */
+    .video-frame { max-width: 900px; width:100%; border-radius: 14px; padding: 14px; box-sizing: border-box; margin: 0 auto; }
+    .video-frame { background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius: 16px; box-shadow: 0 8px 30px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.02); }
+    .video-frame > .relative { border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,255,255,0.03); display:flex; align-items:center; justify-content:center; width:100%; max-height:calc(100vh - 180px); }
+
+    /* Poster thumbnail in header */
+    #modalPoster { width:64px; height:40px; min-width:64px; display:flex; align-items:center; justify-content:center; }
+
+    /* Close button larger on small screens */
+    #modalClose { border: 1px solid transparent; }
+
+    /* Player styling tweaks */
+    .video-frame video { background: #000; display:block; width:100%; height:auto; max-height:calc(100vh - 240px); object-fit:contain; object-position:center; }
+    .video-frame iframe { width:100%; height:100%; display:block; max-height:calc(100vh - 240px); }
+
+    /* Optional play pulse (hidden by default) */
+    #videoPlayPulse { transition: opacity .28s ease; }
+
+    /* Custom video controls styling if supported by browser */
+    video::-webkit-media-controls-panel { background-image: linear-gradient(transparent, rgba(0, 0, 0, 0.7)) !important; }
+
+    @media (max-width: 640px) {
+      .video-frame { padding: 10px; }
+      #modalTitle { font-size: 1.125rem; }
+    }
+
+    /* Small-screen bottom-sheet behaviour */
+    @media (max-width: 640px) {
+      #tutorialModal { align-items: flex-end; padding: 12px 12px 20px 12px; }
+      #tutorialModal > .z-10 { width:100%; max-width:100%; margin:0; }
+      #tutorialModal .mx-2 { border-radius: 12px 12px 0 0; max-height: 70vh; }
+      .video-frame { max-width:100%; padding:12px; }
+      .video-frame > .relative { max-height: calc(60vh); }
+    }
+  </style>
+
+  <script src="assets/js/components.js"></script>
+  <script>
+    Components.init();
+
+    (function () {
+      const modal    = document.getElementById('tutorialModal');
+      const video    = document.getElementById('tutorialVideo');
+      const title    = document.getElementById('modalTitle');
+      const subtitle = document.getElementById('modalSubtitle');
+      const backdrop = document.getElementById('modalBackdrop');
+      const playerContainer = document.querySelector('.video-frame > .relative');
+
+      const posterEl = document.getElementById('modalPoster');
+
+      function openModal(videoUrl, videoTitle, videoSubtitle, posterUrl) {
+        // set poster if provided
+        if (posterUrl) {
+          posterEl.style.backgroundImage = `url(${posterUrl})`;
+          posterEl.textContent = '';
+        } else {
+          posterEl.style.backgroundImage = '';
+          posterEl.textContent = (videoSubtitle || videoTitle || 'Tutorial');
+        }
+        title.textContent = videoTitle || 'Exercise Tutorial';
+        subtitle.textContent = videoSubtitle || 'Video and pointers';
+
+        // Clear previous iframe if any
+        const existingIframe = playerContainer.querySelector('iframe');
+        if (existingIframe) existingIframe.remove();
+
+        // Decide whether to use <video> (local mp4) or iframe (YouTube/Vimeo)
+        const isYouTube = /youtube\.com|youtu\.be/.test(videoUrl);
+
+        if (isYouTube) {
+          // hide native video element
+          video.style.display = 'none';
+          // create iframe embed
+          let videoId = '';
+          try {
+            const u = new URL(videoUrl);
+            if (u.hostname.includes('youtu')) {
+              if (u.searchParams.get('v')) videoId = u.searchParams.get('v');
+              else videoId = u.pathname.split('/').pop();
+            }
+          } catch (e) {
+            videoId = videoUrl.split('/').pop();
+          }
+          const iframe = document.createElement('iframe');
+          iframe.setAttribute('src', `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1`);
+          iframe.setAttribute('allow', 'autoplay; encrypted-media; fullscreen');
+          iframe.setAttribute('allowfullscreen', '');
+          iframe.className = 'w-full h-full';
+          iframe.style.border = '0';
+          playerContainer.appendChild(iframe);
+        } else {
+          // Local video file
+          // remove any iframe leftovers
+          const iframeLeft = playerContainer.querySelector('iframe');
+          if (iframeLeft) iframeLeft.remove();
+          video.style.display = 'block';
+          const sourceEl = video.querySelector('source');
+          if (sourceEl) sourceEl.src = videoUrl;
+          if (posterUrl) video.setAttribute('poster', posterUrl); else video.removeAttribute('poster');
+          try { video.load(); } catch (e) {}
+          video.play().catch(() => {});
+        }
+
+        modal.style.display = 'flex';
+          // add mobile class for bottom-sheet on small screens
+          if (window.innerWidth <= 640) modal.classList.add('mobile'); else modal.classList.remove('mobile');
+          modal.classList.remove('modal-close');
+        void modal.offsetWidth; // reflow
+        modal.classList.add('modal-open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        modal.classList.remove('modal-open');
+        modal.classList.add('modal-close');
+        modal.addEventListener('animationend', function handler() {
+          modal.style.display = 'none';
+          modal.classList.remove('mobile');
+          modal.classList.remove('modal-close');
+          // stop native video
+          try { video.pause(); } catch (e) {}
+          const srcEl = video.querySelector('source');
+          if (srcEl) srcEl.src = '';
+          // remove any iframe embeds
+          const existingIframe = playerContainer.querySelector('iframe');
+          if (existingIframe) existingIframe.remove();
+          // show video element again for next use
+          video.style.display = 'block';
+          document.body.style.overflow = '';
+          modal.removeEventListener('animationend', handler);
+        });
+      }
+
+      // Open on Tutorial button click
+      document.querySelectorAll('.tutorial-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          openModal(btn.dataset.video, btn.dataset.title, btn.dataset.subtitle, btn.dataset.poster);
+        });
+      });
+
+      // Close triggers
+      document.getElementById('modalClose').addEventListener('click', closeModal);
+      backdrop.addEventListener('click', closeModal);
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && modal.style.display !== 'none') closeModal();
+      });
+    })();
+  </script>
+</body>
+</html>
+
+
